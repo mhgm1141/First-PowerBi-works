@@ -1,35 +1,56 @@
-# data-professionals-salary-analysis
-Interactive Power BI dashboard analyzing salaries, tools, and job satisfaction of 630 data professionals.
+# Data Professionals Salary Analysis
 
-Good day :)
-I’ve been practicing Power BI extensively because I’m highly interested in data analytics. This is my first project published on GitHub.
-They say a picture is worth a thousand words, so I decided to document it and share my progress.
+![Power BI](https://img.shields.io/badge/Power_BI-Desktop-F2C811)
+![DAX](https://img.shields.io/badge/DAX-measures-blue)
+![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
-This project was inspired by a course on Udemy. While the dataset and general concepts come from the course, the dashboard development, visual design, and data storytelling were created independently using Power BI.  
-All credit for the original dataset and learning materials goes to the course instructor.
+**Interactive Power BI dashboard of a survey of 630 data professionals worldwide** — roles, salaries, tools
+and job satisfaction, built on a dataset from a Udemy course. Dashboard design, visuals and storytelling are
+my own.
 
---------------------------------------------
+---
 
-Overview
+## Questions it answers
 
-This project is an interactive dashboard built in Power BI that analyzes the results of a survey conducted with 630 data professionals worldwide.
-The goal is to provide insights into the current landscape of the data industry, including roles, salaries, tools, and job satisfaction.
+| # | Question |
+|---|----------|
+| 1 | How much does each data role earn on average? |
+| 2 | How difficult is it to break into the data industry? |
+| 3 | Which programming languages does each role use most? |
+| 4 | How satisfied are professionals with their salary and work-life balance? |
+| 5 | Which countries have the most respondents? |
 
---------------------------------------------
+---
 
-Key Questions Answered
+## Headline figures
 
-- How much does each data role earn on average?  
-- How difficult is it to break into the data industry?  
-- Which programming languages are most used by role?  
-- How satisfied are professionals with their salary and work-life balance?  
-- Which countries have the highest number of respondents?  
+| Figure | Value |
+|--------|-------|
+| Respondents | 630 |
+| Average age | 29.87 years |
+| Work-life balance satisfaction | 5.74 / 10 |
+| Salary satisfaction | 4.27 / 10 |
 
---------------------------------------------
+---
 
-General Overview
+## Files
 
-- Total respondents: 630  
-- Average age: 29.87 years  
-- Work-life balance satisfaction: 5.74 / 10  
-- Salary satisfaction: 4.27 / 10  
+```
+Professionals Survey Break Down.pbix   # Power BI Desktop report: model, measures and dashboard
+```
+
+Open it with Power BI Desktop (free, Windows).
+
+---
+
+## License
+
+The dashboard and its measures are under the [MIT License](LICENSE). The dataset and course materials belong
+to the Udemy course instructor and are not covered by that license.
+
+---
+
+## 👤 Author
+
+**Manuel Humberto Gutierrez Moreno** — Industrial Engineer · Business Control & Data Analytics
+[LinkedIn](https://linkedin.com/in/gutierrezmh/) · [GitHub](https://github.com/mhgm1141)
